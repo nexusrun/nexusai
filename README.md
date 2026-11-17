@@ -10,6 +10,7 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/nexusrun/nexusai)
 [![NEXUS AI MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/io.github.nexusrun/nexus-ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.nexusrun/nexus-ai)
 [![smithery badge](https://smithery.ai/badge/sali/nexusai)](https://smithery.ai/servers/sali/nexusai)
+[![mcptry](https://mcptry.com/badge/io.github.nexusrun/nexus-ai)](https://mcptry.com/servers/io.github.nexusrun/nexus-ai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nexusai--run-0077b5?style=flat-square&logo=linkedin)](https://linkedin.com/company/nexusai-run)
 
 ---
